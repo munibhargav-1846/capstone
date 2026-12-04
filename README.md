@@ -2,7 +2,7 @@
 
 ### Organize Work. Track Progress. Get Things Done.
 
-    <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/03c6d120-8fc1-434e-a031-3d35b5fca8fe" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/03c6d120-8fc1-434e-a031-3d35b5fca8fe" />
 
 
 **Taskline** is a modern Trello-inspired task management platform designed to organize projects, manage tasks, and track progress through an intuitive Kanban workflow.

@@ -1,161 +1,136 @@
+# ✦ TASKLINE
 
-<p align="center">
-  <img src="assets/taskline-icon.png" alt="Taskline logo" width="110" />
-</p>
+### Organize Work. Track Progress. Get Things Done.
 
-<h1 align="center">Taskline</h1>
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/03c6d120-8fc1-434e-a031-3d35b5fca8fe" />
 
-<h3 align="center">Organize Work. Track Progress. Get Things Done.</h3>
 
-<p align="center">
-  A Trello-inspired Kanban task management application for organizing workspaces,
-  boards, and tasks in one place.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Task%20Management-2563eb?style=for-the-badge" alt="Task management" />
-  <img src="https://img.shields.io/badge/Platform-Web-111827?style=for-the-badge" alt="Web application" />
-</p>
+**Taskline** is a modern Trello-inspired task management platform designed to organize projects, manage tasks, and track progress through an intuitive Kanban workflow.
 
 ---
 
-## Overview
+## 📌 About The Project
 
-**Taskline** is a web-based task and project management application inspired by Trello.
-It gives users a centralized place to organize projects into workspaces, create Kanban
-boards, and track tasks as they move through different stages.
+Taskline provides a centralized workspace where users can create boards, organize tasks, manage projects, and monitor their workflow.
 
-The interface is designed around a clean dashboard and a board-based workflow, making
-it easier to see current work and keep tasks organized.
+It is designed to make project management simple, structured, and efficient.
 
-## Screenshots
+## 🖥️ Application Preview
 
 ### Dashboard
 
-The dashboard provides an overview of the user's workspace, recent boards, and tasks
-assigned to them.
+<img width="1917" height="903" alt="Screenshot 2026-12-04 160202" src="https://github.com/user-attachments/assets/1fed1493-be05-4372-bd9e-9b2d4f21bb81" />
 
-<p align="center">
-  <img src="assets/dashboard.png" alt="Taskline dashboard showing the workspace overview" width="100%" />
-</p>
+
+The dashboard provides an overview of workspaces, recent boards, notifications, and assigned tasks.
 
 ### Kanban Board
 
-The board view organizes cards into workflow lists such as **To Do**, **In Progress**,
-and **Done**. Users can add cards and lists and access board tools from the board toolbar.
+<img width="1917" height="902" alt="Screenshot 2026-12-04 160255" src="https://github.com/user-attachments/assets/571ca52c-c5f4-4b8f-90ef-40491325081c" />
 
-<p align="center">
-  <img src="assets/kanban-board.png" alt="Taskline Kanban board with To Do, In Progress, and Done lists" width="100%" />
-</p>
 
-## Features
+The Kanban board allows users to organize tasks into different workflow stages:
 
-- **Dashboard:** View workspace information, recent boards, and assigned tasks.
-- **Workspaces:** Keep related boards and projects grouped in workspaces.
-- **Kanban boards:** Organize work using customizable lists.
-- **Task cards:** Add cards to lists to represent individual tasks.
-- **Workflow tracking:** Separate tasks into stages such as To Do, In Progress, and Done.
-- **Board tools:** Access filtering, backdrop, member, activity, and archive controls.
-- **Search:** Search across boards, cards, and workspaces.
-- **User area:** Access profile, notifications, settings, and sign-out options.
+- **To Do** – Tasks waiting to be started.
+- **In Progress** – Tasks currently being worked on.
+- **Done** – Successfully completed tasks.
 
-> Feature availability may depend on the current implementation and connected backend.
+---
 
-## Technology
+## ✨ Key Features
 
-Add or update the technologies below to match the actual project implementation.
+- 📋 **Workspace Management** – Create and manage multiple workspaces.
+- 📌 **Kanban Boards** – Organize projects using boards and lists.
+- 📝 **Task Cards** – Create and manage individual tasks.
+- 🔄 **Workflow Management** – Move tasks between different stages.
+- 🔍 **Global Search** – Search boards, cards, and workspaces.
+- 👥 **Member Management** – Manage workspace and board members.
+- 🔔 **Notifications** – Access activity and notifications.
+- 🎨 **Modern Interface** – Clean and user-friendly design.
+- 🌙 **Theme Support** – Switch between available appearance modes.
+- 📦 **Archive Management** – Keep archived content organized.
 
-| Layer | Technology |
-|---|---|
-| Frontend | Add your frontend framework or library |
-| Styling | Add your styling technology |
-| Backend | Add your backend technology, if applicable |
-| Database | Add your database, if applicable |
-| Version control | Git and GitHub |
+## 🛠️ Technology Stack
 
-## Getting Started
+Update according to the actual technologies used in the project.
 
-### Prerequisites
+- Frontend: Your frontend framework
+- Styling: CSS
+- Backend: Your backend technology
+- Database: Your database technology
+- Version Control: Git and GitHub
 
-Install the tools required by your project:
+## ⚙️ Installation
 
-- Git
-- Node.js and npm, if the project uses a Node-based setup
+### 1. Clone the Repository
 
-### Installation
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-1. Clone the repository:
+### 2. Navigate to the Project
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
+```bash
+cd taskline
+```
 
-2. Move into the project directory:
+### 3. Install Dependencies
 
-   ```bash
-   cd taskline
-   ```
+```bash
+npm install
+```
 
-3. Install dependencies (if your project has a `package.json`):
+### 4. Run the Application
 
-   ```bash
-   npm install
-   ```
+```bash
+npm run dev
+```
 
-4. Start the development server using the script configured in your project. For a Vite project, this is commonly:
+Open the local URL displayed in your terminal.
 
-   ```bash
-   npm run dev
-   ```
-
-5. Open the local URL printed in your terminal.
-
-> Replace `YOUR_REPOSITORY_URL` and the commands above if your repository uses a different setup.
-
-## Project Structure
-
-The exact structure depends on your implementation. A typical layout could look like this:
+## 📂 Project Structure
 
 ```text
-taskline/
+TASKLINE/
+│
 ├── assets/
 │   ├── taskline-icon.png
 │   ├── dashboard.png
 │   └── kanban-board.png
+│
 ├── src/
 ├── public/
 ├── package.json
 └── README.md
 ```
 
-## Future Improvements
+## 🚀 Future Improvements
 
-Potential additions for future versions include:
+- Real-time collaboration
+- Advanced task analytics
+- Calendar integration
+- Task deadlines and reminders
+- Enhanced team permissions
+- Mobile application support
 
-- Real-time collaboration and shared workspaces
-- Task due dates, labels, and priority levels
-- Task assignments and member permissions
-- Calendar view and deadline reminders
-- More detailed activity history
-- Workspace and board analytics
-- Responsive improvements for mobile devices
-
-## Contributing
+## 🤝 Contributing
 
 Contributions and suggestions are welcome.
 
 1. Fork the repository.
-2. Create a branch for your changes.
-3. Commit your changes.
-4. Push the branch to your fork.
-5. Open a pull request describing your updates.
+2. Create a new branch.
+3. Make your changes.
+4. Commit and push your changes.
+5. Submit a Pull Request.
 
-## License
+## 📄 License
 
-Add the license that applies to this project before publishing or distributing it.
+Add the appropriate license before distributing this project.
 
 ---
 
-<p align="center">
-  <strong>Taskline — Plan Better. Work Smarter. Stay Organized.</strong>
-</p>
+### TASKLINE
+
+**Plan Better. Work Smarter. Stay Organized.**
+
+Made with ❤️ and code.
